@@ -1,8 +1,7 @@
 import React, { useRef } from 'react';
 import { useReveal } from '../hooks/useReveal';
 
-// ── V5 Bug Fix: Earthquake and Club Management had the SAME topColor (#0D9488).
-// V6 Fix: Every project has a genuinely unique color identity.
+
 const PROJECTS = [
   {
     emoji: '🌍',

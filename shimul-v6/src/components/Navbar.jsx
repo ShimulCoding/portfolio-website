@@ -42,7 +42,8 @@ const Navbar = () => {
              className="h-16 flex items-center justify-between">
 
           {/* Logo */}
-          <a href="#home" style={{ textDecoration: 'none', display: 'flex',
+          <a href="#home" aria-label="Shimul Chowdhury — Home"
+             style={{ textDecoration: 'none', display: 'flex',
                                     alignItems: 'baseline', gap: 2 }}>
             <span style={{
               fontFamily: 'Fraunces, serif', fontWeight: 800, fontSize: '1.35rem',
@@ -55,7 +56,7 @@ const Navbar = () => {
           </a>
 
           {/* Desktop nav */}
-          <nav className="hidden md:flex items-center gap-7">
+          <nav className="hidden md:flex items-center gap-7" aria-label="Primary">
             {LINKS.map(({ label, href }) => (
               <a key={href} href={href} className="nav-link">{label}</a>
             ))}
@@ -70,11 +71,14 @@ const Navbar = () => {
 
           {/* Hamburger — mobile */}
           <button
+            type="button"
             onClick={() => setOpen(o => !o)}
             className="md:hidden"
             style={{ background: 'none', border: 'none', cursor: 'pointer',
                      display: 'flex', flexDirection: 'column', gap: 5, padding: 8 }}
-            aria-label="Toggle navigation"
+            aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={open}
+            aria-controls="mobile-nav-panel"
           >
             {[0, 1, 2].map(i => (
               <span key={i} style={{
@@ -92,11 +96,15 @@ const Navbar = () => {
 
         {/* Mobile dropdown */}
         {open && (
-          <div style={{
+          <div id="mobile-nav-panel"
+               role="dialog"
+               aria-label="Mobile navigation"
+               style={{
             background: 'rgba(255,251,245,0.97)', backdropFilter: 'blur(20px)',
             borderTop: '1px solid rgba(0,0,0,0.06)', padding: '20px 24px 24px',
           }}>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+            <nav style={{ display: 'flex', flexDirection: 'column', gap: 20 }}
+                 aria-label="Mobile primary">
               {LINKS.map(({ label, href }) => (
                 <a key={href} href={href} className="nav-link"
                    style={{ fontSize: '1rem' }}
@@ -109,7 +117,7 @@ const Navbar = () => {
                  style={{ justifyContent: 'center', marginTop: 4 }}>
                 Hire Me
               </a>
-            </div>
+            </nav>
           </div>
         )}
       </header>

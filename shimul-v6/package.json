@@ -1,7 +1,7 @@
 {
-  "name": "shimul-portfolio-v4",
+  "name": "shimul-portfolio-v6",
   "private": true,
-  "version": "4.0.0",
+  "version": "6.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",

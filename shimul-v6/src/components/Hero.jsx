@@ -204,6 +204,7 @@ const Hero = () => {
               <div style={{ position: 'relative', zIndex: 1,
                             animation: 'floatY 8s ease-in-out infinite' }}>
                 <div style={{
+                  position: 'relative',
                   borderRadius: 'var(--r-photo)',
                   overflow: 'hidden',
                   border: '3px solid rgba(255,255,255,0.9)',

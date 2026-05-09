@@ -74,11 +74,13 @@ const Contact = () => {
             {/* ── Left: Contact link cards — 2 of 5 cols ─────── */}
             <div className="lg:col-span-2"
                  style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-              {CONTACT_LINKS.map(l => (
+              {CONTACT_LINKS.map(l => {
+                const external = l.href.startsWith('http');
+                return (
                 <a key={l.label}
                    href={l.href}
-                   target={l.href.startsWith('http') ? '_blank' : undefined}
-                   rel="noopener noreferrer"
+                   target={external ? '_blank' : undefined}
+                   rel={external ? 'noopener noreferrer' : undefined}
                    className="card-v6"
                    style={{ display: 'flex', alignItems: 'center', gap: 14,
                             padding: '14px 18px', textDecoration: 'none' }}>
@@ -111,7 +113,7 @@ const Contact = () => {
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                   </svg>
                 </a>
-              ))}
+              );})}
 
               {/* Availability note */}
               <div style={{ marginTop: 8, padding: '16px 18px', borderRadius: 14,
@@ -160,30 +162,33 @@ const Contact = () => {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-5"
                        style={{ marginBottom: 18 }}>
                     <div>
-                      <label className="t-label"
+                      <label htmlFor="contact-name" className="t-label"
                              style={{ display: 'block', marginBottom: 8, color: 'var(--soft)' }}>
                         Your Name
                       </label>
-                      <input className="input-v6" type="text" placeholder="John Doe"
+                      <input id="contact-name" name="name" autoComplete="name"
+                             className="input-v6" type="text" placeholder="John Doe"
                              value={name} onChange={e => setName(e.target.value)} required />
                     </div>
                     <div>
-                      <label className="t-label"
+                      <label htmlFor="contact-email" className="t-label"
                              style={{ display: 'block', marginBottom: 8, color: 'var(--soft)' }}>
                         Your Email
                       </label>
-                      <input className="input-v6" type="email"
+                      <input id="contact-email" name="email" autoComplete="email"
+                             className="input-v6" type="email"
                              placeholder="john@university.edu"
                              value={email} onChange={e => setEmail(e.target.value)} required />
                     </div>
                   </div>
 
                   <div style={{ marginBottom: 24 }}>
-                    <label className="t-label"
+                    <label htmlFor="contact-message" className="t-label"
                            style={{ display: 'block', marginBottom: 8, color: 'var(--soft)' }}>
                       Message
                     </label>
-                    <textarea className="input-v6" rows={5}
+                    <textarea id="contact-message" name="message" rows={5}
+                              className="input-v6"
                               style={{ resize: 'vertical', minHeight: 120 }}
                               placeholder="Tell me about your opportunity, research topic, or project idea..."
                               value={msg} onChange={e => setMsg(e.target.value)} required />
@@ -227,7 +232,7 @@ export const Footer = () => (
         <span style={{ fontFamily: 'Fraunces, serif', fontWeight: 700,
                         fontSize: '1.1rem', color: 'var(--ink)' }}>Shimul</span>
         <span style={{ fontFamily: 'Fraunces, serif', fontStyle: 'italic',
-                        fontWeight: 500, fontSize: '1.1rem', color: 'var(--teal)' }}>C.</span>
+                        fontWeight: 500, fontSize: '1.1rem', color: 'var(--teal)' }}>Chowdhury.</span>
         <span style={{ color: 'var(--soft)', fontSize: '0.82rem', marginLeft: 4 }}>
           © {new Date().getFullYear()} · All rights reserved
         </span>
@@ -239,7 +244,7 @@ export const Footer = () => (
         fontSize: '0.68rem', color: 'var(--soft)',
         letterSpacing: '0.05em',
       }}>
-        Built with React + Tailwind CSS
+        Crafted with React · Vite · Tailwind CSS
       </p>
     </div>
   </footer>

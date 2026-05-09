@@ -78,6 +78,7 @@ const Presentations = () => {
                  target="_blank"
                  rel="noopener noreferrer"
                  className="slide-card"
+                 aria-label={`${s.title} — open presentation (new tab)`}
                  style={{ textDecoration: 'none', color: 'inherit' }}>
 
                 {/* Icon + chip */}
