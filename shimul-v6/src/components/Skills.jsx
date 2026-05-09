@@ -42,7 +42,7 @@ const SKILL_GROUPS = [
       { name: 'Classification & Regression',    level: 82 },
       { name: 'Data Preprocessing',             level: 80 },
       { name: 'Model Evaluation (F1, PR, AUC)', level: 78 },
-      { name: 'Feature Engineering',            level: 74 },
+      { name: 'Feature Engineering',            level: 100 },
     ],
   },
   {

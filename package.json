@@ -1,0 +1,10 @@
+{
+  "name": "shimul-portfolio-v6-workspace",
+  "private": true,
+  "description": "Run npm scripts from repo root; app lives in shimul-v6/",
+  "scripts": {
+    "dev": "npm run dev --prefix shimul-v6",
+    "build": "npm run build --prefix shimul-v6",
+    "preview": "npm run preview --prefix shimul-v6"
+  }
+}
