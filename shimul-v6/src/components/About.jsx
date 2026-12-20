@@ -78,8 +78,8 @@ const About = () => {
                 </p>
                 <p>
                   Maintaining a CGPA of{' '}
-                  <strong style={{ color: 'var(--teal)' }}>3.94 / 4.00</strong>{' '}
-                  — earning the Vice Chancellor's Scholarship in 2025 — reflects the same
+                  <strong style={{ color: 'var(--teal)' }}>3.93 / 4.00</strong>{' '}
+                  — earning the Vice Chancellor's Scholarship in 2025 and 2026 — reflects the same
                   discipline I bring to every project: structured thinking, thorough execution,
                   and a refusal to ship something I'm not proud of. My earthquake prediction
                   project isn't just a class exercise; it's a two-stage ML pipeline built on
@@ -131,7 +131,7 @@ const About = () => {
                   { k: 'University', v: 'Metropolitan University' },
                   { k: 'Degree',     v: 'BSc in CSE' },
                   { k: 'Status',     v: '2023 – Present' },
-                  { k: 'CGPA',       v: '3.94 / 4.00' },
+                  { k: 'CGPA',       v: '3.93 / 4.00' },
                   { k: 'Focus',      v: 'AI, ML & Web Dev' },
                   { k: 'Location',   v: 'Sylhet, Bangladesh 🇧🇩' },
                 ].map(({ k, v }) => (
