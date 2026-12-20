@@ -151,7 +151,7 @@ const Hero = () => {
                 CSE undergraduate at{' '}
                 <strong style={{ color: 'var(--ink)' }}>Metropolitan University, Sylhet</strong>{' '}
                 with a CGPA of{' '}
-                <strong style={{ color: 'var(--teal)' }}>3.94 / 4.00</strong>.
+                <strong style={{ color: 'var(--teal)' }}>3.93 / 4.00</strong>.
                 Passionate about AI, machine learning research, and building full-stack applications
                 that solve real-world problems.
               </p>
@@ -182,7 +182,7 @@ const Hero = () => {
               borderTop: '1px solid rgba(0,0,0,0.07)',
               flexWrap: 'wrap',
             }}>
-              <StatItem rawValue="3.94" label="CGPA / 4.00"
+              <StatItem rawValue="3.93" label="CGPA / 4.00"
                         color="var(--teal)"   suffix="" triggerCount={startCount} />
               <StatItem rawValue="200"  label="CF Problems"
                         color="var(--amber)"  suffix="+" triggerCount={startCount} />
@@ -238,7 +238,7 @@ const Hero = () => {
                     Academic Award
                   </p>
                   <p style={{ fontSize: '0.82rem', fontWeight: 600, color: 'var(--ink)' }}>
-                    🏆 VC's Scholarship 2025
+                    🏆 VC's Scholarship 2025 &amp; 2026
                   </p>
                 </div>
 

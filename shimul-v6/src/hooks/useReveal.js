@@ -30,7 +30,7 @@ export const useReveal = (threshold = 0.1, once = true) => {
 
 // ─── useCounter ─────────────────────────────────────────────────────────────
 // Animates a number from 0 to `target` over `duration` ms using easeOutExpo.
-// Used in the Hero stats row to make 3.94, 200, etc. count up when visible.
+// Used in the Hero stats row to make 3.93, 200, etc. count up when visible.
 export const useCounter = (target, duration = 1800, start = false) => {
   const [value, setValue] = useState(0);
   const frameRef = useRef(null);
