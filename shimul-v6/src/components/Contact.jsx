@@ -21,12 +21,6 @@ const CONTACT_LINKS = [
     href: 'https://codeforces.com/profile/shimulc17',
     chipCls: 'chip-amber', accentColor: 'var(--amber)',
   },
-  {
-    icon: '📱', label: 'Phone',
-    value: '+880 1990 019201',
-    href: 'tel:+8801990019201',
-    chipCls: 'chip-blue', accentColor: 'var(--blue)',
-  },
 ];
 
 // ─── Contact Component ───────────────────────────────────────────────────────
